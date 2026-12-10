@@ -1,59 +1,86 @@
-## Hi there 👋
+<div align="center">
 
-I'm Rafa, a Physics and CompSci graduate working as a Python teacher in Singapore. I'm currently working on a wide variety of projects, with a focus on neural networks and AI.
+# `riff-raff-17` · model card
 
-## 🖥️ Tech Stack
+<a href="https://github.com/riff-raff-17">
+  <img width="560" height="100" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=1000&pause=100&multiline=true&repeat=false&width=560&height=100&lines=%3E%3E%3E+import+riff_raff;%3E%3E%3E+riff_raff.status();%27breaking+things,+fixing+things,+showing+you+how%27" alt=">>> import riff_raff >>> riff_raff.status() 'breaking things, fixing things, showing you how'" />
+</a>
 
-I mostly use:
+</div>
 
-#### Languages and Frameworks
+```python
+>>> riff_raff.generate("Who are you?", temperature=0.2)
+"Hi! I work on LLMs and robotics, mostly in Python and C++.
+ I also like helping people who are new to all of this."
+```
 
-<img src="https://skillicons.dev/icons?i=py,r,ocaml,matlab,md,docker" alt="Languages & Frameworks" />
+## Model details
 
-#### Design
-<img src="https://skillicons.dev/icons?i=js,html,css" alt="Languages & Frameworks" />
+| | |
+|---|---|
+| **Architecture** | Human (with a CS degree) |
+| **Languages** | Python and C++ |
+| **Fine-tuned on** | LLMs, robotics, teaching programming |
+| **Context window** | 40 open tabs across 3 browsers |
+| **Hardware** | 70B ambitions, 1 GB of RAM |
+| **Deployed in** | Singapore |
+| **Latest checkpoint** | 2026-11 |
 
-#### Databases
+## Intended use
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="Databases" />
+- Building things with LLMs and getting them onto robots
+- Turning ideas into code and then making it faster
+- Explaining how it all works to people who are just starting
 
-#### Utilities and Platforms
+## Training data
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab" alt="Utilities and Platforms" />
+<pre>
+<b>pretraining</b> ........ <b>B.Sc. (Hons) Physics, Computer Science @ Yale-NUS College</b>
+
+<b>fine-tune #1</b> ....... <b>Research Assistant @ Yale-NUS College</b>
+                     ├─ objective: lab-wide Raspberry Pi monitoring system (I2C sensors → MySQL)
+                     ├─ did: built the Python + Glade (GTK) GUI: I2C device auto-detection,
+                     │       live sensor readouts, MySQL connection testing
+                     ├─ did: added historical analysis: query any time range across all Pis,
+                     │       compare nodes, export stats to CSV, plot results
+                     └─ eval: ran the lab's 16-node sensor network
+
+<b>fine-tune #2</b> ....... <b>Research Assistant @ Yale-NUS College</b>
+                     ├─ objective: make contiguous cartograms easy to create without code
+                     ├─ did: helped building an interactive web tool around Gastner et al.'s 
+                     │       cartogram algorithm
+                     └─ eval: live at <a href="https://go-cart.io">go-cart.io</a>
+
+<b>currently</b> .......... <b>Academic Instructor / Curriculum Developer @ Titan Tech Academy</b>
+                     └─ objective: educate students on AI, programming, and robotics
+</pre>
+
+## Evaluation
+
+| Project | What it does | Stack |
+|---|---|---|
+| [TTA Class Files](riff-raff-17/TTA-Class-Files) | Teaching files used for classes | Python, C++ |
+| [National Youth Tech Championship 2026](/teacher-tta/National-Youth-Tech-Championship-2026) | Designed challenges for the Singapore national robotics competition | Python |
 
 
-## 🎓 Experience
+<p>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=riff-raff-17&theme=tokyo-night&bg_color=00000000&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=riff-raff-17&layout=compact&theme=tokyonight&bg_color=00000000&hide_border=true" />
+</p>
 
-### Bachelor of Science (Hons) @ Yale-NUS College
+## Limitations
 
-Physics (Major), Mathematical, Computational, and Statistical Sciences (Minor)
+- Spends more time configuring dotfiles than writing code
+- Knows enough git commands to get in trouble but not enough to get out
+- Will explain smart pointers to anyone who stands still long enough
 
-### Research Assistant @ Yale-NUS College 
+## Contact
 
-Projects:
+- Ask me about LLMs, robotics, Python and C++, competitive programming, or getting started in AI!
+- Reach me at:
 
-- Building GUI in Glade and Python for the Olsen Lab Raspberry Pi Monitoring System, which enables any Raspberry Pi to collect data from I2C sensors and send that data to the Olsen Lab MySQL server
-- Cartogram builder using the cartogram generation algorithm written by Gastner et. al. in 2018 to create an interactive cartogram-generating website.
-- Thesis: Mapping electroluminescence of nanodiamonds using Python
-
-<h2>🌐 Social Links</h2>
-
-Reach me at any of the following!
-  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphael-romasanta/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/riff-raff-17)
-
-
-## 📊 Github Stats
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riff-raff-17&layout=compact&theme=tokyonight&hide_border=true&locale=en" alt="Top Languages" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=riff-raff-17&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riff-raff-17&theme=github_dark)
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=riff-raff-17&theme=github_dark)
-
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafalr522@gmail.com)
 
 
 <!--
