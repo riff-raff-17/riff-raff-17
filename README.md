@@ -59,8 +59,8 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [TTA Class Files](riff-raff-17/TTA-Class-Files) | Teaching files used for classes | Python, C++ |
-| [National Youth Tech Championship 2026](/teacher-tta/National-Youth-Tech-Championship-2026) | Designed challenges for the Singapore national robotics competition | Python |
+| [TTA Class Files](https://github.com/riff-raff-17/TTA-class-files) | Teaching files used for classes | Python, C++ |
+| [National Youth Tech Championship 2026](https://github.com/teacher-tta/National-Youth-Tech-Championship-2026) | Designed challenges for the Singapore national robotics competition | Python |
 
 
 <p>
